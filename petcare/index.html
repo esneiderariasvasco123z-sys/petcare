@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio"><span class="brand-mark">🐾</span> PetCare</a>
@@ -48,12 +49,36 @@
       </div>
     </section>
 
-    <section class="search-panel section-wrap" aria-label="Buscar servicios">
-      <div class="search-intro"><span class="search-icon">⌕</span><div><strong>¿Qué necesita tu mascota?</strong><small>Encuentra el servicio ideal</small></div></div>
-      <label class="search-field"><span>Tipo de servicio</span><select><option>Selecciona un servicio</option><option>Veterinaria</option><option>Peluquería</option><option>Paseadores</option><option>Guardería</option></select></label>
-      <label class="search-field"><span>Ubicación</span><input type="text" placeholder="Ciudad o zona"></label>
-      <a class="btn search-btn" href="#servicios">Buscar <span>→</span></a>
-    </section>
+<section class="search-panel section-wrap" aria-label="Buscar servicios">
+  <div class="search-intro">
+    <span class="search-icon">⌕</span>
+    <div>
+      <strong>¿Qué necesita tu mascota?</strong>
+      <small>Encuentra el servicio ideal</small>
+    </div>
+  </div>
+
+  <label class="search-field">
+    <span>Tipo de servicio</span>
+    <select id="tipoServicio">
+      <option value="">Selecciona un servicio</option>
+      <option value="Veterinaria">Veterinaria</option>
+      <option value="Peluquería">Peluquería</option>
+      <option value="Paseadores">Paseadores</option>
+      <option value="Guardería">Guardería</option>
+    </select>
+  </label>
+
+  <label class="search-field">
+    <span>Ubicación</span>
+    <input id="ubicacion" type="text" placeholder="Ciudad o zona">
+  </label>
+
+  <button class="btn search-btn" id="buscarServicio" type="button">
+    Buscar →
+  </button>
+</section>
+
 
     <section class="section-wrap services-section" id="servicios">
       <div class="section-heading">
@@ -68,19 +93,83 @@
       </div>
     </section>
 
-    <section class="provider-section" id="proveedores">
-      <div class="section-wrap">
-        <div class="section-heading">
-          <div><span class="eyebrow">PROFESIONALES PARA ELLOS</span><h2>Encuentra quien los cuide</h2><p>Conoce opciones, revisa sus perfiles y elige la que mejor se adapte a tu mascota.</p></div>
-          <a class="btn btn-outline" href="#servicios">Ver todos</a>
-        </div>
-        <div class="provider-grid">
-          <article class="provider-card"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Consultorio veterinario"><div class="provider-info"><span class="tag">Veterinaria</span><h3>Centro Veterinario</h3><p>Atención general para mascotas</p><div class="provider-bottom"><span>★ 4.9 <small>(reseñas de ejemplo)</small></span><a href="#registro">Ver perfil →</a></div></div></article>
-          <article class="provider-card"><img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80" alt="Perro durante su cuidado"><div class="provider-info"><span class="tag">Peluquería</span><h3>Pet Style</h3><p>Baño y cuidado estético</p><div class="provider-bottom"><span>★ 4.8 <small>(reseñas de ejemplo)</small></span><a href="#registro">Ver perfil →</a></div></div></article>
-          <article class="provider-card"><img src="https://images.unsplash.com/photo-1551739440-5dd934d3a94a?auto=format&fit=crop&w=700&q=80" alt="Perro disfrutando al aire libre"><div class="provider-info"><span class="tag">Paseadores</span><h3>Happy Walk</h3><p>Paseos y actividad al aire libre</p><div class="provider-bottom"><span>★ 4.9 <small>(reseñas de ejemplo)</small></span><a href="#registro">Ver perfil →</a></div></div></article>
-        </div>
+<section class="provider-section" id="proveedores">
+  <div class="section-wrap">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">PROFESIONALES PARA ELLOS</span>
+        <h2>Encuentra quien los cuide</h2>
+        <p>Conoce opciones, revisa sus perfiles y elige la que mejor se adapte a tu mascota.</p>
       </div>
-    </section>
+      <a class="btn btn-outline" href="#servicios">Ver todos</a>
+    </div>
+
+    <div class="provider-grid">
+
+      <article class="provider-card">
+  <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Consultorio veterinario">
+  <div class="provider-info">
+    <span class="tag">Veterinaria</span>
+    <h3>Centro Veterinario</h3>
+    <p>Atención general para mascotas</p>
+
+    <div class="provider-bottom">
+      <span>★ 4.9 <small>(reseñas de ejemplo)</small></span>
+    </div>
+
+    <details class="profile-toggle">
+      <summary>Ver perfil</summary>
+      <p><strong>Servicio:</strong> Consultas y atención veterinaria general.</p>
+      <p><strong>Especialidad:</strong> Cuidado y bienestar animal.</p>
+      <p><strong>Horario:</strong> Lunes a sábado.</p>
+    </details>
+  </div>
+</article>
+
+<article class="provider-card">
+  <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80" alt="Perro durante su cuidado">
+  <div class="provider-info">
+    <span class="tag">Peluquería</span>
+    <h3>Pet Style</h3>
+    <p>Baño y cuidado estético</p>
+
+    <div class="provider-bottom">
+      <span>★ 4.8 <small>(reseñas de ejemplo)</small></span>
+    </div>
+
+    <details class="profile-toggle">
+      <summary>Ver perfil</summary>
+      <p><strong>Servicio:</strong> Baño, cepillado y peluquería.</p>
+      <p><strong>Especialidad:</strong> Higiene y estética de mascotas.</p>
+      <p><strong>Horario:</strong> Lunes a sábado.</p>
+    </details>
+  </div>
+</article>
+
+<article class="provider-card">
+  <img src="https://images.unsplash.com/photo-1551739440-5dd934d3a94a?auto=format&fit=crop&w=700&q=80" alt="Perro disfrutando al aire libre">
+  <div class="provider-info">
+    <span class="tag">Paseadores</span>
+    <h3>Happy Walk</h3>
+    <p>Paseos y actividad al aire libre</p>
+
+    <div class="provider-bottom">
+      <span>★ 4.9 <small>(reseñas de ejemplo)</small></span>
+    </div>
+
+    <details class="profile-toggle">
+      <summary>Ver perfil</summary>
+      <p><strong>Servicio:</strong> Paseos y actividad física.</p>
+      <p><strong>Especialidad:</strong> Recreación y bienestar animal.</p>
+      <p><strong>Horario:</strong> Lunes a sábado.</p>
+    </details>
+  </div>
+</article>
+
+    </div>
+  </div>
+</section>
+
 
     <section class="about section-wrap" id="nosotros">
       <div class="about-icon">🐾</div>
@@ -94,6 +183,74 @@
       <p>Conectando mascotas con el cuidado que merecen.</p>
       <span>© 2026 PetCare · Proyecto académico</span>
     </div>
+
+<section class="contact-section" id="registro">
+  <div class="section-wrap contact-container">
+    <div class="contact-heading">
+      <span class="eyebrow">CONTÁCTANOS</span>
+      <h2>¿Necesitas ayuda para tu mascota?</h2>
+      <p>Déjanos tus datos y cuéntanos qué servicio estás buscando.</p>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          placeholder="Escribe tu nombre"
+          required
+          minlength="3"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="correo">Correo electrónico</label>
+        <input
+          type="email"
+          id="correo"
+          name="correo"
+          placeholder="ejemplo@correo.com"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="servicio">Servicio de interés</label>
+        <select id="servicio" name="servicio" required>
+          <option value="">Selecciona un servicio</option>
+          <option value="Veterinaria">Veterinaria</option>
+          <option value="Peluquería">Peluquería</option>
+          <option value="Paseadores">Paseadores</option>
+          <option value="Guardería">Guardería</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="mensaje">Mensaje</label>
+        <textarea
+          id="mensaje"
+          name="mensaje"
+          placeholder="Cuéntanos qué necesitas..."
+          required
+          minlength="10"
+          rows="4"
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn">
+        Enviar solicitud →
+      </button>
+
+      <p id="formMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
+
+
