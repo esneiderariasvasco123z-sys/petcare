@@ -33,3 +33,18 @@ Esneider, Alejandro , Julian
 ## Estado
 
 Proyecto en desarrollo.
+
+## Funcionalidades implementadas
+
+- Búsqueda de servicios para mascotas por categoría.
+- Navegación entre las diferentes secciones.
+- Visualización de información de proveedores.
+- Formulario de contacto con validación de datos.
+- Diseño adaptable a dispositivos móviles.
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Git y GitHub
